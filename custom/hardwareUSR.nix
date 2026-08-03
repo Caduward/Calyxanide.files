@@ -4,8 +4,8 @@
     enable = true;
     enable32Bit = true;
   };
- boot.kernelPackages = pkgs.linuxPackages_xanmod_latest;
-# boot.kernelParams = [];
+ boot.kernelPackages = pkgs.linuxPackages_latest;
+ boot.kernelParams = ["amdgpu.ppfeaturemask=0xfffd7fff" "pcie_aspm=off"];
  boot.kernelModules = [
  "amdgpu"
 ];  

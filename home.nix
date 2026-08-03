@@ -21,7 +21,6 @@
 	libreoffice
 	findutils
 	file
-	discord
 	obsidian
 	btop
 	firefox

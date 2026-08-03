@@ -85,6 +85,7 @@ xdg.portal = {
 	allowUnfreePredicate = (pkg: true);
 	allowUnfree = true;
 	allowUnfreeRedistributable = true;
+	rocmSupport = true;
 };
 
    environment.systemPackages =
@@ -112,7 +113,6 @@ xdg.portal = {
 	gamescope
 	legcord
 	openjdk21
-	openjdk8
 	easyeffects
 	vintagestory
 	]);
@@ -153,7 +153,7 @@ xdg.portal = {
 	"obscopy" = "bash /etc/nixos/scripts/copyObsidianVault.sh";
 	"obspull" = "source /etc/nixos/scripts/pullObsidianVault.sh";
 	"obspush" = "source /etc/nixos/scripts/sendObsidian.sh";
-	"vs" = "mesa_glthread=true gamemoderun vintagestory";
+	"vs" = "mesa_glthread=false gamemoderun vintagestory";
 	"cpush" = "source /etc/nixos/scripts/sendCTPs.sh";
 	"cpull" = "source /etc/nixos/scripts/pullCTPs.sh";
 	};
@@ -203,13 +203,14 @@ xdg.portal = {
 #---------------OUTROS----------------------------
   environment.sessionVariables = {
 	WLR_DRM_NO_ATOMIC = 1;
-	WLR_NO_HARDWARE_CURSORS = 1;
+#	WLR_NO_HARDWARE_CURSORS = 1;
 	WLR_RENDERER = "vulkan";
 #	WLR_SCENE_DISABLE_DIRECT_SCANOUT = 1;
 	WLR_DRM_NO_DIRECT_SCANOUT=1;
 	AMD_VULKAN_ICD = "RADV";
 	NIXOS_OZONE_WL = "1";
 };
+
 #-----------------------VERSAO--------------------------
   nix.settings = {
   experimental-features = [ "nix-command" "flakes" ];
