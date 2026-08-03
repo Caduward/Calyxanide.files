@@ -48,7 +48,7 @@ in {
     {title = "Adicionar um jogo não Steam";}
     {title = "PagSeguro";}
     {class = "XTerm";}
-    {class = "foot";}
+    {app_id = "foot";}
 ];
   colors = {
     focused = {

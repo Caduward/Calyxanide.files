@@ -56,6 +56,7 @@
 	p7zip
 	vlc
 	jetbrains.webstorm
+	powertop
        ];
 #----OFF----
 #	nodejs
