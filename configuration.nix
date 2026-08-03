@@ -120,6 +120,8 @@
 	"wf" = "sudo bash /etc/nixos/scripts/displayWIFI.sh";
 	"cpush" = "source /etc/nixos/scripts/sendCTPs.sh";
 	"cpull" = "source /etc/nixos/scripts/pullCTPs.sh";
+	"luapush" = "source /etc/nixos/scripts/sendLua.sh";
+	"luapull" = "source /etc/nixos/scripts/pullLua.sh";
 	};
 };
 #--------------------FSTAB-FILESYSTEM---------------------
