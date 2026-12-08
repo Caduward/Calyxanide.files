@@ -2,4 +2,4 @@
 cd ~/gitprojects/Lua && \
 git fetch origem principal && \
 git status && \
-git pull origem principal &&
+git pull origem principal 
